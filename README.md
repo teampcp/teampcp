@@ -1,6 +1,6 @@
 <div align="center">
 
-# $LIDES$
+# SLIDES
 
 **bug bounty hunter**
 

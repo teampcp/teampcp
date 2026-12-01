@@ -1,11 +1,5 @@
-<div align="center">
+# ![SLIDES](./assets/slides-header.svg)
 
-# SLIDES
-
-**bug bounty hunter**
-
-proud owner of [leakbase.vip](https://leakbase.vip)
-
-</div>
+**Bug bounty hunter** · Owner of [leakbase.vip](https://leakbase.vip)
 
 <!-- $LIDES$ -->

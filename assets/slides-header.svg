@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="156" viewBox="0 0 840 156" role="img" aria-labelledby="title desc">
+  <title id="title">SLIDES</title>
+  <desc id="desc">An ivory wordmark beside a stack of photographic slides. An apricot sun sits above the mountains in the top frame.</desc>
+
+  <rect width="840" height="156" rx="14" fill="#20242b"/>
+  <text x="46" y="99" fill="#f6f1e8" font-family="system-ui, 'DejaVu Sans', sans-serif" font-size="76" font-weight="800">SLIDES</text>
+  <rect x="51" y="116" width="38" height="5" rx="2.5" fill="#ffad80"/>
+
+  <g transform="translate(594 23)">
+    <rect width="148" height="92" rx="7" fill="#2b3039" stroke="#767983" stroke-width="2"/>
+  </g>
+  <g transform="translate(624 29)">
+    <rect width="148" height="92" rx="7" fill="#3b414c" stroke="#b8afa6" stroke-width="2"/>
+  </g>
+  <g transform="translate(651 34) rotate(5)">
+    <rect width="148" height="92" rx="7" fill="#f6f1e8"/>
+    <defs>
+      <clipPath id="aperture">
+        <rect x="13" y="11" width="122" height="63" rx="3"/>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#aperture)">
+      <rect x="13" y="11" width="122" height="63" fill="#2b3039"/>
+      <circle cx="107" cy="30" r="9" fill="#ffad80"/>
+      <path d="M10 76 51 35 79 61 95 46 139 77Z" fill="#808693"/>
+      <path d="M9 75 43 58 64 69 90 53 139 77Z" fill="#505865"/>
+    </g>
+    <rect x="14" y="80" width="22" height="3" rx="1.5" fill="#9c5132"/>
+  </g>
+</svg>
